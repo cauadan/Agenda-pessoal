@@ -1,0 +1,14 @@
+# Dependências
+node_modules/
+backend/node_modules/
+
+# Banco local
+backend/agenda.db
+
+# Variáveis de ambiente
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
